@@ -55,6 +55,6 @@ The best way to solve the problems that today’s forums have, is to re-implemen
 **Presentation:** [https://goo.gl/1rQKTk][3]
 
 
-  [1]: https://he-s3.s3.amazonaws.com/media/uploads/f3f43b4.png
+  [1]: https://he-s3.s3.amazonaws.com/media/uploads/8c70abc.png
   [2]: https://www.youtube.com/watch?v=7R2-YFpCaHg
   [3]: https://goo.gl/1rQKTk
