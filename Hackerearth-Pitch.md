@@ -10,7 +10,7 @@ The latest iteration of online communication may be social media, but the most p
  
 The best way to solve the problems that today’s forums have, is to re-implement the way the forums are built with cutting edge technology. With the rapid growth and inculcation of Machine Learning and NLP algorithms in almost all domains of technology, we believe the next generation forums must be built with ML at its core. 
 
-**Features:**
+**[Features][1]:**
  
  - Ability to ask, answer questions. Tag users, comment on questions & answers.
  - Frank, a voice-enabled smart assistant that performs actions on voice command.
@@ -47,14 +47,20 @@ The best way to solve the problems that today’s forums have, is to re-implemen
 
 **Architecture Diagram:**
 
-![enter image description here][1]
+![Forli - Techstack][2]
+
+**Video:** [https://www.youtube.com/watch?v=7R2-YFpCaHg][3]
+
+**Presentation:** [https://goo.gl/1rQKTk][4]
+
+**Mock:**
+![Forli - Home][5]
+
+*Attached few mock screens of various components.*
 
 
-**Video:** [https://www.youtube.com/watch?v=7R2-YFpCaHg][2]
-
-**Presentation:** [https://goo.gl/1rQKTk][3]
-
-
-  [1]: https://he-s3.s3.amazonaws.com/media/uploads/8c70abc.png
-  [2]: https://www.youtube.com/watch?v=7R2-YFpCaHg
-  [3]: https://goo.gl/1rQKTk
+  [1]: https://goo.gl/1rQKTk
+  [2]: https://he-s3.s3.amazonaws.com/media/uploads/8c70abc.png
+  [3]: https://www.youtube.com/watch?v=7R2-YFpCaHg
+  [4]: https://goo.gl/1rQKTk
+  [5]: https://he-s3.s3.amazonaws.com/media/uploads/b963f79.jpg
