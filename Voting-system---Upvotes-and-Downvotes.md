@@ -1,1 +1,1 @@
-###  Technical details about voting system****
+###  Technical details about voting system
