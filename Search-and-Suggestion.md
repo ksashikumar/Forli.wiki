@@ -6,4 +6,8 @@ The Similar questions API is built with Searchkick's [`similar`](http://www.ruby
 
 Questions and Tag suggestion API is built with the default filtering API. 
 
-All the search and suggestions API implementation could be find in: `app/controllers/search_controller.rb`
+All the search and suggestions API implementation could be find in: [`app/controllers/search_controller.rb`](https://github.com/ksashikumar/Forli/blob/master/app/controllers/search_controller.rb)
+
+The indexing logic is done in: [`lib/search/searchable.rb`](https://github.com/ksashikumar/Forli/blob/master/lib/search/searchable.rb)
+
+After each `create` and `update` of the ES indexed columns, the data is pushed to background for ES indexing 
