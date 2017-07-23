@@ -1,1 +1,2 @@
-Welcome to the Forli wiki!
+Forli is a simple, modern forum that intelligently categorizes questions, suggests the right answers, and routes discussions to the person best capable of answering them. When users ask a question, it's category is instantly determined, and the most relevant answers from related questions are surfaced. Participants in the forum who provide consistent best answers become experts on that category. Questions from those categories are surfaced for them ‘automagically’. Forli also naturally attract angry questions so our sentimental analysis would route such questions to the most empathetic expert capable of answering them.
+
