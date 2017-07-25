@@ -18,4 +18,6 @@ The notification creation part is offloaded to the background jobs. The worker t
 
 Forli also has real-time broadcasts to the client through the use of [`Action Cable`](http://edgeguides.rubyonrails.org/action_cable_overview.html). `Redis` is used as the adapter for Action Cable.
 
-The worker, after creating an entry in database, also broadcasts to the notification channel. 
+The worker, after creating an entry in the database, also broadcasts to the notification channel. 
+
+[TODO] In the Ember app, [`ember-cable`](https://github.com/algonauti/ember-cable) add-on is used to communicate with the channel. 
