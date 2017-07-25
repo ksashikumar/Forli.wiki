@@ -19,7 +19,7 @@ There are 2 available dashboard metrics in Forli:
 * `Volume Trends` - Distribution of number of discussions created over the period of time
 * [In Development] `Sentiment Trends` - Distribution of sentiment scores of discussions created over the period of time
 
-Both of these metrics queries data from Elasticsearch. The [`date_histogram`](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-aggregations-bucket-datehistogram-aggregation.html) aggregation is used to query the data.
+Both of these metrics queries data from Elasticsearch. The [`date_histogram`](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-aggregations-bucket-datehistogram-aggregation.html) and [`Date Range`](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-aggregations-bucket-daterange-aggregation.html) aggregation is used to query the data.
 
 The API for the metrics are: 
 * `PUT api/v1/reports/volume_trends`
